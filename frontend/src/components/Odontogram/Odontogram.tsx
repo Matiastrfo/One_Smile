@@ -333,7 +333,7 @@ const Odontogram: React.FC<OdontogramProps> = ({ pieces, treatments = [], partia
 } overlays={getOverlays(num)} displayNumber={label} dimmed={dimmed} />
                 <button
                   onClick={() => setToothModalNumber(num)}
-                  className={`text-[11px] font-bold mt-0.5 w-5 h-5 rounded-full flex items-center justify-center transition-colors ${dimmed ? 'opacity-35 grayscale' : ''} ${
+                  className={`text-[0.6875rem] font-bold mt-0.5 w-5 h-5 rounded-full flex items-center justify-center transition-colors ${dimmed ? 'opacity-35 grayscale' : ''} ${
                     hasTreatment(num)
                       ? 'bg-primary text-primary-foreground'
                       : 'text-foreground hover:bg-muted'
@@ -389,7 +389,7 @@ const Odontogram: React.FC<OdontogramProps> = ({ pieces, treatments = [], partia
                     <button
                       onClick={() => setToothModalNumber(num)}
                       style={{ marginTop: '4px' }}
-                      className={`text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center transition-colors ${
+                      className={`text-[0.6875rem] font-bold w-5 h-5 rounded-full flex items-center justify-center transition-colors ${
                         hasTreatment(num)
                           ? 'bg-primary text-primary-foreground'
                           : 'text-foreground hover:bg-muted'
@@ -522,7 +522,7 @@ const Odontogram: React.FC<OdontogramProps> = ({ pieces, treatments = [], partia
 
         {/* Arcada superior */}
         <div className="flex flex-col items-center gap-3">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Arcada Superior</span>
+          <span className="text-[0.625rem] font-bold uppercase tracking-widest text-muted-foreground">Arcada Superior</span>
           <div
             className="border-b-2 border-slate-200 dark:border-slate-700 pb-5 rounded-lg transition-all"
             style={upperProtesis ? { outline: `3px solid ${archProtesisColor(UPPER_TEETH, 'PROTESIS')}`, outlineOffset: '6px' } : {}}
@@ -539,7 +539,7 @@ const Odontogram: React.FC<OdontogramProps> = ({ pieces, treatments = [], partia
           >
             {renderArch(LOWER_RIGHT, LOWER_LEFT)}
           </div>
-          <span className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Arcada Inferior</span>
+          <span className="text-[0.625rem] font-bold uppercase tracking-widest text-muted-foreground">Arcada Inferior</span>
         </div>
 
         {/* Botones limpiar */}
@@ -587,7 +587,7 @@ const Odontogram: React.FC<OdontogramProps> = ({ pieces, treatments = [], partia
       {/* Panel derecho — selector de dentición */}
       {onDentitionModeChange && (
         <div className="flex flex-col gap-2 shrink-0">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground text-center">Dentición</span>
+          <span className="text-[0.625rem] font-bold uppercase tracking-widest text-muted-foreground text-center">Dentición</span>
           <button
             onClick={() => onDentitionModeChange('adulto')}
             className={`flex flex-col items-center gap-1 px-3 py-3 rounded-2xl border text-xs font-semibold transition-colors ${

@@ -33,14 +33,14 @@ function BarGroup({ label, attended, absent, cancelled, pending, max }: {
   const total = attended + absent + cancelled + pending;
   return (
     <div className="flex flex-col items-center gap-1 min-w-[32px]">
-      <span className="text-[10px] font-bold text-foreground">{total > 0 ? total : ""}</span>
+      <span className="text-[0.625rem] font-bold text-foreground">{total > 0 ? total : ""}</span>
       <div className="flex items-end gap-0.5 h-24 w-full">
         {[attended, absent, cancelled, pending].map((v, i) => (
           <div key={i} className="flex-1 rounded-t-sm transition-all"
             style={{ height: max > 0 ? `${(v / max) * 96}px` : "0", backgroundColor: BAR_COLORS[i] }} />
         ))}
       </div>
-      <span className="text-[10px] text-muted-foreground text-center leading-tight">{label}</span>
+      <span className="text-[0.625rem] text-muted-foreground text-center leading-tight">{label}</span>
     </div>
   );
 }

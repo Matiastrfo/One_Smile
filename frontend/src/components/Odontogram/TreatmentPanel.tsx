@@ -62,12 +62,12 @@ export function TreatmentPanel({ selected, onChange }: TreatmentPanelProps) {
 
       {/* Header */}
       <div className="px-3 py-2.5 border-b border-border/60 bg-muted/30">
-        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Herramienta</p>
+        <p className="text-[0.625rem] font-bold uppercase tracking-widest text-muted-foreground">Herramienta</p>
       </div>
 
       {/* Color selector */}
       <div className="px-3 py-3 border-b border-border/60 space-y-2">
-        <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Color</p>
+        <p className="text-[0.625rem] font-semibold uppercase tracking-wider text-muted-foreground">Color</p>
         <div className="flex gap-2">
           {availableColors.map(c => (
             <button
@@ -85,7 +85,7 @@ export function TreatmentPanel({ selected, onChange }: TreatmentPanelProps) {
           ))}
         </div>
         {currentConfig && (
-          <p className="text-[10px] text-muted-foreground leading-tight">{COLOR_LABEL[selected.color]}</p>
+          <p className="text-[0.625rem] text-muted-foreground leading-tight">{COLOR_LABEL[selected.color]}</p>
         )}
       </div>
 

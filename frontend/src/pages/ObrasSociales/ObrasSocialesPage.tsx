@@ -100,7 +100,7 @@ function ObraSocialCard({ obra, onChanged, onDelete }: { obra: ObraSocial; onCha
         <div className="flex items-center gap-2">
           <h3 className="font-bold text-foreground">{obra.name}</h3>
           {obra.is_custom && (
-            <span className="flex items-center gap-1 text-[10px] font-semibold text-primary bg-primary/10 px-2 py-0.5 rounded-full">
+            <span className="flex items-center gap-1 text-[0.625rem] font-semibold text-primary bg-primary/10 px-2 py-0.5 rounded-full">
               <BadgeCheck className="h-3 w-3" /> Personalizada
             </span>
           )}

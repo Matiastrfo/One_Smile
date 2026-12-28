@@ -101,7 +101,7 @@ export function EmailRemindersPage() {
               <label className="text-xs font-semibold text-muted-foreground flex items-center gap-1.5">
                 Contraseña / App Password
                 {emailForm.smtp_password === MASKED_PASSWORD && (
-                  <span className="text-[10px] font-normal text-green-600 dark:text-green-400">✓ Guardada — tocá para cambiarla</span>
+                  <span className="text-[0.625rem] font-normal text-green-600 dark:text-green-400">✓ Guardada — tocá para cambiarla</span>
                 )}
               </label>
               <div className="relative">
@@ -113,7 +113,7 @@ export function EmailRemindersPage() {
                   {showEmailPass ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                 </button>
               </div>
-              <p className="text-[10px] text-muted-foreground">
+              <p className="text-[0.625rem] text-muted-foreground">
                 Gmail: usá una <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noreferrer" className="text-primary underline">App Password</a> ·
                 Outlook/Hotmail: tu contraseña normal (con verificación en 2 pasos puede requerir contraseña de app)
               </p>
@@ -128,7 +128,7 @@ export function EmailRemindersPage() {
               placeholder="Ej: 5492611234567"
               onChange={e => setEmailForm(prev => ({ ...prev, whatsapp_number: e.target.value }))}
               className="w-full sm:w-64 border border-input bg-background px-3 py-2 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary" />
-            <p className="text-[10px] text-muted-foreground">
+            <p className="text-[0.625rem] text-muted-foreground">
               Con código de país, sin espacios ni "+" (ej: 54 9 261 123 4567 → 5492611234567). Los botones "Confirmar turno" / "Cancelar turno" del mail de recordatorio le abren WhatsApp al paciente directo a este número, con el mensaje ya escrito. Si lo dejás vacío, esos botones no aparecen.
             </p>
           </div>

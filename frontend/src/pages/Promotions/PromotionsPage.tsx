@@ -251,7 +251,7 @@ export function PromotionsPage() {
                 <img src={promotionImageUrl(p)} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
               </div>
               <div className="p-3 space-y-1.5">
-                <span className="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-primary/10 text-primary">{p.category}</span>
+                <span className="inline-block text-[0.625rem] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-primary/10 text-primary">{p.category}</span>
                 <p className="text-sm font-semibold leading-snug line-clamp-2">{p.title}</p>
               </div>
             </button>

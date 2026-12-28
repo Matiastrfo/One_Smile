@@ -120,13 +120,13 @@ export function MonthCalendar({ appointments, getPatientName, selectedDate, onDa
                           <div
                             key={appt.id}
                             title={`${getPatientName(appt.patient_id)} — ${appt.date_time.split(" ")[1] ?? ""}`}
-                            className={`text-[10px] font-medium text-white px-1.5 py-0.5 rounded truncate ${STATUS_COLORS[appt.status ?? "PENDING"]}`}
+                            className={`text-[0.625rem] font-medium text-white px-1.5 py-0.5 rounded truncate ${STATUS_COLORS[appt.status ?? "PENDING"]}`}
                           >
                             {appt.date_time.split(" ")[1] ?? ""} {getPatientName(appt.patient_id)}
                           </div>
                         ))}
                         {dayAppts.length > 3 && (
-                          <span className="text-[10px] text-muted-foreground pl-1">+{dayAppts.length - 3} más</span>
+                          <span className="text-[0.625rem] text-muted-foreground pl-1">+{dayAppts.length - 3} más</span>
                         )}
                       </div>
                     </>

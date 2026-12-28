@@ -8,6 +8,7 @@ import { getMyProfile, uploadAvatar, updateMyName } from "../api/profileApi";
 import logoSidebar from "../assets/logo-sidebar.png.png";
 import logoSidebarDark from "../assets/logo-sidebar-dark.png";
 import { TodayBanner } from "../components/TodayBanner";
+import { ZoomControl } from "../components/ZoomControl";
 import { useToast } from "../context/ToastContext";
 
 export function MainLayout() {
@@ -128,7 +129,7 @@ export function MainLayout() {
         <div className="px-3 py-4 border-b flex justify-between items-center">
           <div className="flex-1 flex flex-col items-center gap-1">
             <img src={theme === "dark" ? logoSidebarDark : logoSidebar} alt="OneSmile" className="h-32 w-auto object-contain" />
-            <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-muted-foreground">Odontología Trifiro</span>
+            <span className="text-[0.6875rem] font-semibold tracking-[0.2em] uppercase text-muted-foreground">Odontología Trifiro</span>
           </div>
           <button
             className="md:hidden p-1 text-muted-foreground hover:bg-muted rounded-md"
@@ -220,6 +221,7 @@ export function MainLayout() {
               <p className="text-xs text-muted-foreground uppercase tracking-wide">{user?.role}</p>
             </div>
           </div>
+          <ZoomControl />
           <button
             onClick={toggleTheme}
             className="flex items-center w-full gap-3 px-3 py-2.5 rounded-xl transition-colors text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground"

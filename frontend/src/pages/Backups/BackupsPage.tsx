@@ -98,7 +98,7 @@ export function BackupsPage() {
                 placeholder={config?.is_default_path ? config.destination_path : "Dejar vacío para usar la carpeta por defecto"}
                 onChange={e => setForm(prev => ({ ...prev, destination_path: e.target.value }))}
                 className="w-full border border-input bg-background px-3 py-2 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary" />
-              <p className="text-[10px] text-muted-foreground">
+              <p className="text-[0.625rem] text-muted-foreground">
                 Por defecto se guarda en <span className="font-mono">Documentos\ONE Smile\Backups</span>. Si tenés Google Drive o OneDrive sincronizado, apuntá acá esa carpeta para quedar cubierto también si se rompe el disco.
               </p>
             </div>

@@ -154,7 +154,7 @@ export function DayPanel({ date, appointments, getPatientName, getPatientEmail, 
                         {getPatientName(appt.patient_id)}
                       </span>
                       <Select value={status} onValueChange={val => handleStatusChange(appt.id!, val, appt.notes)}>
-                        <SelectTrigger className={`w-fit gap-1 cursor-pointer text-[11px] font-semibold border rounded-full px-2.5 py-0.5 h-auto focus:ring-0 focus:ring-offset-0 ${cfg.cls}`}>
+                        <SelectTrigger className={`w-fit gap-1 cursor-pointer text-[0.6875rem] font-semibold border rounded-full px-2.5 py-0.5 h-auto focus:ring-0 focus:ring-offset-0 ${cfg.cls}`}>
                           <span className={`h-1.5 w-1.5 rounded-full ${cfg.dot} shrink-0`} />
                           <SelectValue />
                         </SelectTrigger>
@@ -175,7 +175,7 @@ export function DayPanel({ date, appointments, getPatientName, getPatientEmail, 
 
                     {/* Nota */}
                     {appt.notes && (
-                      <div className="mt-1 inline-flex items-center gap-1 text-[11px] text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-md px-2 py-0.5 max-w-full">
+                      <div className="mt-1 inline-flex items-center gap-1 text-[0.6875rem] text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-md px-2 py-0.5 max-w-full">
                         <StickyNote className="h-3 w-3 shrink-0" />
                         <span className="truncate">{appt.notes}</span>
                       </div>

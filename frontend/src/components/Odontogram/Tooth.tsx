@@ -90,7 +90,7 @@ export default function Tooth({ piece, onFaceClick, onErase, isRangeStart = fals
       >
         {/* Tooltip de cara */}
         {hoveredFace && (
-          <div className="absolute -top-7 left-1/2 -translate-x-1/2 z-50 bg-gray-800 text-white text-[10px] font-semibold px-2 py-0.5 rounded whitespace-nowrap pointer-events-none">
+          <div className="absolute -top-7 left-1/2 -translate-x-1/2 z-50 bg-gray-800 text-white text-[0.625rem] font-semibold px-2 py-0.5 rounded whitespace-nowrap pointer-events-none">
             {getFaceLabel(hoveredFace, tooth_number)}
           </div>
         )}

@@ -851,14 +851,14 @@ export function PatientProfilePage() {
                                       <img src={`${API_BASE}${img.file_path}`} alt={img.description || IMAGE_LABELS[img.treatment_type]}
                                         className="w-full h-full object-cover cursor-pointer hover:opacity-90 transition-opacity"
                                         onClick={() => setLightboxImg(`${API_BASE}${img.file_path}`)} />
-                                      <div className="absolute top-1 left-1 text-[8px] font-bold bg-black/60 text-white px-1 py-0.5 rounded">{img.date}</div>
+                                      <div className="absolute top-1 left-1 text-[0.5rem] font-bold bg-black/60 text-white px-1 py-0.5 rounded">{img.date}</div>
                                     </div>
                                     {img.description && (
-                                      <p className="text-[9px] text-muted-foreground px-1.5 pt-1 truncate">{img.description}</p>
+                                      <p className="text-[0.5625rem] text-muted-foreground px-1.5 pt-1 truncate">{img.description}</p>
                                     )}
                                     <button
                                       onClick={async () => { if (await confirmDialog({ message: "¿Eliminar esta imagen?", confirmLabel: "Eliminar", danger: true })) deleteImageMutation.mutate(img.id!); }}
-                                      className="w-full flex items-center justify-center gap-1 py-1 text-[10px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+                                      className="w-full flex items-center justify-center gap-1 py-1 text-[0.625rem] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
                                     >
                                       <Trash2 className="h-3 w-3" /> Eliminar
                                     </button>
@@ -897,12 +897,12 @@ export function PatientProfilePage() {
                             <img src={`${API_BASE}${img.file_path}`} alt="Escáner"
                               className="w-full h-full object-cover cursor-pointer hover:opacity-90 transition-opacity"
                               onClick={() => setLightboxImg(`${API_BASE}${img.file_path}`)} />
-                            <div className="absolute top-1 left-1 text-[8px] font-bold bg-black/60 text-white px-1 py-0.5 rounded">{img.date}</div>
+                            <div className="absolute top-1 left-1 text-[0.5rem] font-bold bg-black/60 text-white px-1 py-0.5 rounded">{img.date}</div>
                           </div>
-                          {img.description && <p className="text-[9px] text-muted-foreground px-1.5 pt-1 truncate">{img.description}</p>}
+                          {img.description && <p className="text-[0.5625rem] text-muted-foreground px-1.5 pt-1 truncate">{img.description}</p>}
                           <button
                             onClick={async () => { if (await confirmDialog({ message: "¿Eliminar este scanner?", confirmLabel: "Eliminar", danger: true })) deleteImageMutation.mutate(img.id!); }}
-                            className="w-full flex items-center justify-center gap-1 py-1 text-[10px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+                            className="w-full flex items-center justify-center gap-1 py-1 text-[0.625rem] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
                           >
                             <Trash2 className="h-3 w-3" /> Eliminar
                           </button>
@@ -1019,14 +1019,14 @@ export function PatientProfilePage() {
                                       <img src={`${API_BASE}${img.file_path}`} alt={img.description || group}
                                         className="w-full h-full object-cover cursor-pointer hover:opacity-90 transition-opacity"
                                         onClick={() => setLightboxImg(`${API_BASE}${img.file_path}`)} />
-                                      <div className="absolute top-1 left-1 text-[8px] font-bold bg-black/60 text-white px-1 py-0.5 rounded">{img.date}</div>
+                                      <div className="absolute top-1 left-1 text-[0.5rem] font-bold bg-black/60 text-white px-1 py-0.5 rounded">{img.date}</div>
                                     </div>
                                     {img.description && (
-                                      <p className="text-[9px] text-muted-foreground px-1.5 pt-1 truncate">{img.description}</p>
+                                      <p className="text-[0.5625rem] text-muted-foreground px-1.5 pt-1 truncate">{img.description}</p>
                                     )}
                                     <button
                                       onClick={async () => { if (await confirmDialog({ message: "¿Eliminar esta imagen?", confirmLabel: "Eliminar", danger: true })) deleteDiagnosticMutation.mutate(img.id!); }}
-                                      className="w-full flex items-center justify-center gap-1 py-1 text-[10px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+                                      className="w-full flex items-center justify-center gap-1 py-1 text-[0.625rem] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
                                     >
                                       <Trash2 className="h-3 w-3" /> Eliminar
                                     </button>
